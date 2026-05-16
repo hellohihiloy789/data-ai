@@ -1,0 +1,32 @@
+language_id,language_name,region_focus,priority_band,visible_in_public_selector,observation_scope,observed_date,source_scope
+lang_01,English,global,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_02,Japanese,APAC,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_03,Chinese (Simplified),APAC,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_04,Korean,APAC,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_05,Spanish,global,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_06,French,global,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_07,German,EMEA,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_08,Portuguese (Brazil),LATAM,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_09,Italian,EMEA,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_10,Hindi,India,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_11,Arabic,MENA,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_12,Bulgarian,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_13,Croatian,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_14,Czech,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_15,Danish,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_16,Dutch,EMEA,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_17,Finnish,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_18,Greek,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_19,Hungarian,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_20,Indonesian,SEA,high,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_21,Malay,SEA,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_22,Norwegian,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_23,Polish,EMEA,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_24,Romanian,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_25,Russian,EMEA,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_26,Slovak,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_27,Swedish,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_28,Tamil,India,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_29,Turkish,EMEA,medium,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_30,Ukrainian,EMEA,low,yes,public menu and input selectors,2026-05-16,observed public site selector
+lang_31,Vietnamese,SEA,high,yes,public menu and input selectors,2026-05-16,observed public site selector

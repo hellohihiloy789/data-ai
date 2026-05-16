@@ -1,0 +1,50 @@
+use_case_id,page_slug,audience_segment,use_case_summary,workflow_theme,pain_point,matching_feature,observation_type,observed_date
+uc_main_01,ai-video-translator,content_creator,Translate local MP4 or MP3 files into another language.,general video translation,upload local files,direct upload support,public use case copy,2026-05-16
+uc_main_02,ai-video-translator,content_creator,Translate a public video URL without downloading it first.,general video translation,avoid manual download,public URL input,public use case copy,2026-05-16
+uc_main_03,ai-video-translator,editor,Export separate subtitle files for downstream editing.,subtitle workflow,need portable subtitle outputs,subtitle file export,public use case copy,2026-05-16
+uc_main_04,ai-video-translator,youtube_creator,Translate YouTube videos into multiple languages to reach global audiences.,YouTube localization,channel growth,YouTube-capable workflow,public use case copy,2026-05-16
+uc_main_05,ai-video-translator,creator,Keep the original speaker voice while localizing the video.,voice cloning,preserve voice identity,voice cloning,public use case copy,2026-05-16
+uc_main_06,ai-video-translator,short_form_creator,Test multilingual TikTok and Shorts content quickly across markets.,short-form localization,fast market testing,shared workflow,public use case copy,2026-05-16
+uc_dub_01,ai-video-dubbing,creator,Reuse a winning video in another language without re-recording it.,dubbing,preserve personality,voice cloning,public use case copy,2026-05-16
+uc_dub_02,ai-video-dubbing,training_team,Turn one training master into many language versions.,training localization,scale internal enablement,repeatable dubbing,public use case copy,2026-05-16
+uc_dub_03,ai-video-dubbing,marketer,Localize product demos without rebuilding the visuals.,product demo localization,reuse creative assets,dub existing walkthroughs,public use case copy,2026-05-16
+uc_dub_04,ai-video-dubbing,brand_team,Launch the same campaign in many markets at once.,campaign localization,same-day rollout,parallel dubbing,public use case copy,2026-05-16
+uc_dub_05,ai-video-dubbing,course_creator,Help students focus on visuals by hearing the lesson in their native language.,course localization,improve comprehension,dubbed audio,public use case copy,2026-05-16
+uc_dub_06,ai-video-dubbing,media_team,Unlock older video archives for new markets.,content library reuse,revive old content,cost-effective dubbing,public use case copy,2026-05-16
+uc_sub_01,ai-subtitle-translator,training_team,Translate subtitles for training videos and demos.,subtitle translation,non-destructive localization,subtitle-only workflow,public use case copy,2026-05-16
+uc_sub_02,ai-subtitle-translator,events_team,"Translate interviews, webinars, and presentations before sharing widely.",subtitle translation,broader distribution,file-based subtitle output,public use case copy,2026-05-16
+uc_sub_03,ai-subtitle-translator,reviewer,Add English subtitles to foreign-language videos for review.,review workflow,understand source material,subtitle translation,public use case copy,2026-05-16
+uc_sub_04,ai-subtitle-translator,ops_team,Translate course and onboarding subtitles for global teams.,internal enablement,team accessibility,subtitle files,public use case copy,2026-05-16
+uc_sub_05,ai-subtitle-translator,marketer,Localize marketing clips while leaving original audio unchanged.,marketing subtitles,preserve original voice,subtitle-only output,public use case copy,2026-05-16
+uc_sub_06,ai-subtitle-translator,editor,Convert existing subtitle files into other languages.,subtitle file workflow,text-first editing,SRT/VTT/TXT support,public use case copy,2026-05-16
+uc_tt_01,ai-tiktok-translator,ecommerce_seller,"Translate Chinese product showcase videos for TikTok Shop in English, Indonesian, or Spanish.",TikTok Shop localization,cross-border selling,TikTok URL workflow,public use case copy,2026-05-16
+uc_tt_02,ai-tiktok-translator,creator,Repurpose trending foreign-language TikTok videos into local-market content.,trend repurposing,faster trend capture,TikTok translation,public use case copy,2026-05-16
+uc_tt_03,ai-tiktok-translator,dropshipper,Research viral product videos from foreign creators.,product research,find winning products,video comprehension,public use case copy,2026-05-16
+uc_tt_04,ai-tiktok-translator,marketer,Analyze competitor ads and creative strategies in other languages.,creative research,ad intelligence,translation for analysis,public use case copy,2026-05-16
+uc_tt_05,ai-tiktok-translator,consumer,"Understand foreign TikTok trends, memes, or live content.",trend discovery,language barrier removal,TikTok translation,public use case copy,2026-05-16
+uc_tt_06,ai-tiktok-translator,creator,Translate your own TikTok videos into several languages to grow by region.,creator localization,regional growth,TikTok output,public use case copy,2026-05-16
+uc_tt_07,ai-tiktok-translator,seller,Localize product demos for new geographic markets.,commerce localization,conversion lift,translated short-form video,public use case copy,2026-05-16
+uc_yt_01,ai-youtube-translator,youtube_creator,"Add Spanish, Portuguese, or Hindi versions to grow a channel internationally.",YouTube growth,global reach,YouTube URL workflow,public use case copy,2026-05-16
+uc_yt_02,ai-youtube-translator,student,Translate tutorials and educational content into the viewer native language.,education access,remove language barrier,YouTube translation,public use case copy,2026-05-16
+uc_yt_03,ai-youtube-translator,training_team,Localize corporate training videos for distributed teams.,internal training,preferred-language learning,YouTube translation,public use case copy,2026-05-16
+uc_yt_04,ai-youtube-translator,researcher,"Watch product reviews, interviews, and documentaries in unfamiliar languages.",research access,faster comprehension,subtitle or dubbing,public use case copy,2026-05-16
+uc_yt_05,ai-youtube-translator,marketer,Support cross-border campaigns with localized video content.,marketing localization,video-first campaigns,translated video,public use case copy,2026-05-16
+uc_yt_06,ai-youtube-translator,academic,Access expert talks and conference sessions regardless of source language.,academic access,knowledge transfer,YouTube translation,public use case copy,2026-05-16
+uc_sh_01,ai-shorts-translator,short_form_creator,"Translate Shorts audio into Spanish, Portuguese, or Hindi for channel growth.",Shorts growth,more regional reach,Shorts URL workflow,public use case copy,2026-05-16
+uc_sh_02,ai-shorts-translator,creator,"Localize fitness, cooking, or DIY Shorts that work across cultures.",evergreen short-form content,cross-market reuse,short-form translation,public use case copy,2026-05-16
+uc_sh_03,ai-shorts-translator,ecommerce_seller,Reuse 60-second product demos across markets.,commerce short-form localization,same creative across regions,video translation,public use case copy,2026-05-16
+uc_sh_04,ai-shorts-translator,educator,Translate educational Shorts into native-language explainers.,learning clips,global student access,short-form dubbing,public use case copy,2026-05-16
+uc_sh_05,ai-shorts-translator,creator,Translate viral Shorts quickly before the trend fades.,trend speed,fast localization cycle,short-form turnaround,public use case copy,2026-05-16
+uc_sh_06,ai-shorts-translator,gaming_creator,Translate gaming or entertainment clips for global audiences.,entertainment localization,bigger reach,short-form dubbing,public use case copy,2026-05-16
+uc_google_01,google-translate-video-alternative,searcher,Find a way to translate video after Google Translate fails on direct video input.,comparison intent,Google Translate limitation,direct video workflow,public use case copy,2026-05-16
+uc_google_02,google-translate-video-alternative,searcher,"Translate videos into English from Spanish, Hindi, and other languages.",translate-to-English demand,language access,AI translation,public use case copy,2026-05-16
+uc_google_03,google-translate-video-alternative,searcher,"Translate MP4, MOV, or AVI files instead of text snippets.",file-based translation,video format support,direct upload,public use case copy,2026-05-16
+uc_google_04,google-translate-video-alternative,creator,Generate dubbed audio with voice cloning rather than translated text only.,dubbing upgrade,need spoken output,voice synthesis,public use case copy,2026-05-16
+uc_google_05,google-translate-video-alternative,business_user,Preserve the original voice characteristics in another language.,quality differentiation,speaker identity,voice cloning,public use case copy,2026-05-16
+uc_google_06,google-translate-video-alternative,business_user,Use video translation for professional content instead of manual hacks.,business workflow,reduce manual labor,end-to-end automation,public use case copy,2026-05-16
+uc_price_01,pricing,trial_user,Estimate what the free tier can do before signup.,pricing evaluation,see trial value,public pricing table,public use case copy,2026-05-16
+uc_price_02,pricing,creator,"Compare Starter, Creator, and Studio plans by output volume.",plan comparison,find best plan,monthly and yearly plans,public use case copy,2026-05-16
+uc_price_03,pricing,team,Estimate dubbing and lip-sync budget by minute.,budgeting,forecast usage cost,credit-per-minute rates,public use case copy,2026-05-16
+uc_price_04,pricing,subscriber,Understand how daily bonus credits interact with paid plans.,credit policy,avoid confusion,credit rules,public use case copy,2026-05-16
+uc_price_05,pricing,team,Use top-up packs for burst translation demand.,capacity planning,handle spikes,top-up packs,public use case copy,2026-05-16
+uc_price_06,pricing,buyer,See whether one shared credit system is simpler than separate tool plans.,pricing model comparison,avoid stacked plans,shared credits,public use case copy,2026-05-16

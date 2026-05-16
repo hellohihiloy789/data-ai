@@ -1,0 +1,14 @@
+pricing_item_id,category,item_name,price_usd,credits,billing_unit,audience_fit,notes,source_page
+rate_subtitle,output_rate,Subtitle-only translation,,1,credit per minute,all users,"Includes transcription, translation, and subtitle output.",pricing
+rate_dubbing,output_rate,Dubbed video translation,,11,credits per minute,creators; teams,"Includes translation, dubbing, and subtitle export.",pricing
+rate_lipsync,output_rate,Lip-sync dubbed video translation,,13,credits per minute,paid users,"Includes translation, dubbing, lip sync, and subtitle export.",pricing
+plan_free,plan,Free,0,20 signup + 2 daily bonus,account,trial users,Lip sync not included.,pricing
+plan_starter_monthly,plan,Starter monthly,19,200 per month,monthly,light usage,Approx. 200 minutes subtitle or 18 minutes dubbing or 15 minutes lip sync.,pricing
+plan_creator_monthly,plan,Creator monthly,49,650 per month,monthly,active creators,Approx. 650 minutes subtitle or 59 minutes dubbing or 50 minutes lip sync.,pricing
+plan_studio_monthly,plan,Studio monthly,99,1600 per month,monthly,high-frequency teams,Approx. 1600 minutes subtitle or 145 minutes dubbing or 123 minutes lip sync.,pricing
+plan_starter_yearly,plan,Starter yearly,190,200 per month,yearly,light usage,Two months free relative to monthly billing.,pricing
+plan_creator_yearly,plan,Creator yearly,490,650 per month,yearly,active creators,Best yearly value on the page.,pricing
+plan_studio_yearly,plan,Studio yearly,990,1600 per month,yearly,high-frequency teams,Monthly credit grants continue within the yearly subscription.,pricing
+topup_s,topup,Top-up S,12,100,one-time,small overages,No expiry.,pricing
+topup_m,topup,Top-up M,55,500,one-time,burst workloads,No expiry.,pricing
+topup_l,topup,Top-up L,120,1200,one-time,heavy short-term demand,No expiry.,pricing

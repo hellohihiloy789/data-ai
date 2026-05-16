@@ -1,0 +1,36 @@
+{
+  "dataset_name": "AI Video Translation Content Intent Dataset",
+  "version": "1.0",
+  "observed_date": "2026-05-16",
+  "related_project_scope": "public AI video localization website observed on 2026-05-16",
+  "tables": {
+    "site_page_inventory.csv": {
+      "rows": 8,
+      "description": "Observed menu-page inventory and page roles."
+    },
+    "language_support_public_web.csv": {
+      "rows": 31,
+      "description": "Publicly visible language options found in selectors."
+    },
+    "pricing_reference_public_web.csv": {
+      "rows": 13,
+      "description": "Observed public rates, plans, and top-up packs."
+    },
+    "faq_library_public_web.csv": {
+      "rows": 24,
+      "description": "Paraphrased FAQ and explanatory statements from public pages."
+    },
+    "use_case_library_public_web.csv": {
+      "rows": 49,
+      "description": "Observed public use cases by page and audience."
+    },
+    "content_intent_records.csv": {
+      "rows": 378,
+      "description": "Derived search-intent and content-angle records tied to the site content model."
+    },
+    "topic_cluster_summary.csv": {
+      "rows": 37,
+      "description": "Aggregated intent clusters from the primary content table."
+    }
+  }
+}

@@ -1,0 +1,69 @@
+file_name,field_name,description
+site_page_inventory.csv,page_id,Stable row id
+site_page_inventory.csv,page_slug,Internal page key
+site_page_inventory.csv,page_name,Human-readable page name
+site_page_inventory.csv,page_url,Public URL observed
+site_page_inventory.csv,page_role,Landing / feature / platform / pricing role
+site_page_inventory.csv,primary_offer,Main product promise on that page
+site_page_inventory.csv,platform_focus,Primary platform or theme
+site_page_inventory.csv,input_modes,Observed input options
+site_page_inventory.csv,output_modes,Observed output options
+site_page_inventory.csv,audience_focus,Audience segments emphasized on-page
+site_page_inventory.csv,notable_points,Important public positioning details
+site_page_inventory.csv,observed_date,Observation date
+language_support_public_web.csv,language_id,Stable row id
+language_support_public_web.csv,language_name,Visible language option
+language_support_public_web.csv,region_focus,Broad region associated with the language
+language_support_public_web.csv,priority_band,Commercial priority judgment for content planning
+language_support_public_web.csv,visible_in_public_selector,Whether publicly visible in selectors
+language_support_public_web.csv,observation_scope,Where the language was observed
+language_support_public_web.csv,observed_date,Observation date
+language_support_public_web.csv,source_url,Public source URL
+pricing_reference_public_web.csv,pricing_item_id,Stable row id
+pricing_reference_public_web.csv,category,output_rate / plan / topup
+pricing_reference_public_web.csv,item_name,Pricing item name
+pricing_reference_public_web.csv,price_usd,Public USD price when shown
+pricing_reference_public_web.csv,credits,Public credit amount or rate
+pricing_reference_public_web.csv,billing_unit,Billing basis
+pricing_reference_public_web.csv,audience_fit,Public or inferred fit
+pricing_reference_public_web.csv,notes,Short explanatory note
+pricing_reference_public_web.csv,source_page,Source page key
+faq_library_public_web.csv,faq_id,Stable row id
+faq_library_public_web.csv,page_slug,Page key
+faq_library_public_web.csv,question,User-facing FAQ question
+faq_library_public_web.csv,answer_summary,Paraphrased answer summary
+faq_library_public_web.csv,topic_tags,Short tag list
+faq_library_public_web.csv,observation_type,FAQ or explanatory source type
+faq_library_public_web.csv,observed_date,Observation date
+use_case_library_public_web.csv,use_case_id,Stable row id
+use_case_library_public_web.csv,page_slug,Page key
+use_case_library_public_web.csv,audience_segment,Audience segment
+use_case_library_public_web.csv,use_case_summary,Observed use-case summary
+use_case_library_public_web.csv,workflow_theme,Theme label
+use_case_library_public_web.csv,pain_point,Underlying pain point
+use_case_library_public_web.csv,matching_feature,Feature that matches the use case
+use_case_library_public_web.csv,observation_type,Observed source type
+use_case_library_public_web.csv,observed_date,Observation date
+content_intent_records.csv,intent_record_id,Stable row id
+content_intent_records.csv,page_slug,Suggested landing page
+content_intent_records.csv,target_language,Target language or n/a for pricing
+content_intent_records.csv,query,Search-style query phrase
+content_intent_records.csv,intent_class,Intent bucket
+content_intent_records.csv,funnel_stage,Top / middle / bottom funnel stage
+content_intent_records.csv,audience_segment,Primary user segment
+content_intent_records.csv,recommended_title,Suggested content title
+content_intent_records.csv,content_angle,What the content should emphasize
+content_intent_records.csv,primary_pain_point,Why the searcher cares
+content_intent_records.csv,matching_feature,Feature or plan that solves it
+content_intent_records.csv,suggested_cta,Recommended CTA direction
+content_intent_records.csv,dataset_origin,Observed or derived note
+content_intent_records.csv,observed_date,Date tied to the source observation
+topic_cluster_summary.csv,cluster_id,Stable cluster id
+topic_cluster_summary.csv,page_slug,Page key
+topic_cluster_summary.csv,intent_class,Intent bucket
+topic_cluster_summary.csv,funnel_stage,Funnel stage
+topic_cluster_summary.csv,record_count,Number of rows in the cluster
+topic_cluster_summary.csv,language_coverage,Languages covered by the cluster
+topic_cluster_summary.csv,audience_mix,Audience segments represented
+topic_cluster_summary.csv,sample_queries,Short examples
+topic_cluster_summary.csv,dataset_origin,Aggregation note
